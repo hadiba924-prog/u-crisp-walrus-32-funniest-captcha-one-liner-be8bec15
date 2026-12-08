@@ -1,24 +1,29 @@
 # Funniest CAPTCHA One-Liner
 
-[![make.fun](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
-[![rank](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
-[![reward](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![make.fun · u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/hadiba924-prog/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/hadiba924-prog/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15)
 
 Entry for the [Funniest CAPTCHA One-Liner](https://make.fun/bounty/u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15) bounty on make.fun.
 
-## The line
+## The one-liner
 
-> I'm sorry, but your mouse moved in a perfectly straight line. Humans wobble. Please wobble — convincingly.
+The entry is a single line spoken by a CAPTCHA to the human trying to prove they're not a robot:
 
-## Why this line
+> "I'm sorry, but your mouse moved in a perfectly straight line. Humans wobble. Please wobble — convincingly."
 
-A CAPTCHA's real job is telling humans from bots, and one of its real signals is how the mouse moves: humans wobble, bots glide in perfect straight lines. So the machine catches the human on the most CAPTCHA-specific tell there is — then, polite and faintly smug, it doesn't ask the human to *be* human. It asks the human to *perform* humanity, convincingly. The joke lands on the first read, comes only from a CAPTCHA's voice, and fits in 106 characters on a single line.
+The joke turns the CAPTCHA's own suspicion back on the user: the most robotic thing about us is how hard we try to look human, and the machine is the one grading our wobble.
 
-## How it works
+## How to run
 
-`main.ts` (Node 22, stdlib only) writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`), with no trailing newline, guarded to 1–200 UTF-8 characters and a single line.
+Requires Node.js 22.
 
-```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
-cat /tmp/out/entry.txt
+```bash
+MAKEFUN_OUTPUT_DIR=./out node main.ts
 ```
+
+This writes the one-liner output to the directory set by `MAKEFUN_OUTPUT_DIR`.
+
+## Why it works
+
+The line lands because it is specific, not generic: a straight mouse path is exactly the kind of tell a real bot detector looks for, and asking a human to "wobble — convincingly" makes the absurdity land in one breath.
